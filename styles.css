@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.profile-card {
+    background: white;
+    border-radius: 12px;
+    max-width: 480px;
+    width: 100%;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+}
+.profile-card h1 {
+    margin-top: 0;
+    color: #1f3a93;
+}
+.profile-card p {
+    line-height: 1.6;
+    color: #4a4a4a;
+}
+.profile-details {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+.profile-details li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+.profile-details li:last-child {
+    border-bottom: none;
+}
+.profile-details span {
+    font-weight: 600;
+    color: #333;
+}
+.bio {
+    background: #eef6ff;
+    padding: 18px;
+    border-radius: 10px;
+    color: #2b3d6b;
+}
+.profile-action {
+    margin-top: 24px;
+    text-align: center;
+}
+.profile-action button {
+    background-color: #1f3a93;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.profile-action button:hover {
+    background-color: #142b6c;
+}
+.profile-message {
+    margin-top: 14px;
+    color: #27527a;
+    font-weight: 600;
+}
